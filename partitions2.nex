@@ -1,0 +1,10 @@
+#NEXUS
+
+BEGIN SETS;
+	charset cytb_pos1 = 1-600\3;
+	charset cytb_pos2 = 2-600\3;
+	charset cytb_pos3 = 3-600\3;
+	charset irbp_pos1 = 601-1874\3;
+	charset irbp_pos2 = 602-1874\3;
+	charset irbp_pos3 = 603-1874\3;
+END;

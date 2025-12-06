@@ -1,0 +1,6 @@
+#NEXUS
+
+BEGIN SETS;
+	charset part1=1-600;
+	charset part2=601-1874;
+END;
