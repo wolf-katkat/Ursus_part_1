@@ -1,2 +1,2 @@
 # Ursus_part_1
-In this Notebook you find several approaches to consructing the philogeny tree of Ursus spesies. In my work the methods Neighbor joining and the maximal likelyhood were applied and compared.
+In this notebook, you will find several approaches to constructing the phylogeny tree of Ursus species. In my work, the methods Neighbor Joining and Maximum Likelihood were applied and compared.
